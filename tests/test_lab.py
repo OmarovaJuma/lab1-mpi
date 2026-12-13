@@ -73,14 +73,16 @@ def test_mpi(tmp_path, processes, M, N, version):
         OMPI_ALLOW_RUN_AS_ROOT_CONFIRM="1",
         OMPI_MCA_rmaps_base_oversubscribe="1",
     )
+    cmd = [
+        launcher,
+        "--oversubscribe",
+        "-n",
+        str(processes),
+        sys.executable,
+        str(ROOT / "src" / f"{version}.py"),
+    ]
     subprocess.run(
-        [
-            launcher,
-            "-n",
-            str(processes),
-            sys.executable,
-            str(ROOT / "src" / f"{version}.py"),
-        ],
+        cmd,
         cwd=tmp_path,
         env=env,
         check=True,

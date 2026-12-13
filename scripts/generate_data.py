@@ -22,6 +22,5 @@ def generate_test_data(M, N, seed, output_dir):
     with open(os.path.join(output_dir, "in.dat"), "w") as f:
         f.write(f"{N}\n{M}\n")
 
-
 if __name__ == "__main__":
-    generate_test_data(5, 3, 42, "data")
+    generate_test_data(200, 100, 42, "data")
