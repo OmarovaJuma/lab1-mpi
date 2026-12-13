@@ -125,7 +125,7 @@ python3 scripts/benchmark.py
 Результаты сохраняются в папку report/
 
 ## 7. Структура проекта
-
+```
 lab1-mpi/
 ├── src/
 │   ├── sequential.py           # Последовательная версия
@@ -146,3 +146,4 @@ lab1-mpi/
 ├── requirements.txt            # Зависимости
 ├── requirements-dev.txt        # Зависимости для разработки
 └── README.md                   # Описание проекта
+```
